@@ -78,12 +78,18 @@ Enter choice: 2
 
           RECORDED ENTRIES
 --------------------------------
+
 ID: 001
 Date: 2026-12-01
+Alert Level: 1
+Observation: Low level unrest.
+
+ID: 002
+Date: 2026-12-02
 Alert Level: 2
 Observation: Increased volcanic activity.
 
-ID: 002
+ID: 003
 Date: 2026-12-03
 Alert Level: 3
 Observation: Elevated volcanic unrest.
