@@ -114,3 +114,4 @@ Observation: Elevated volcanic unrest.
 - Some fields and features may change during Q3 as the project develops.
 - The charting tool will be decided during development.
 - The program is for recording information and is not a replacement for official volcano warnings.
+- This is just a proposal, but it can also serve purpose and may be looked more.
